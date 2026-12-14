@@ -26,7 +26,7 @@
 | LLM | GPT-5-mini |
 | Embedding | text-embedding-3-small |
 | Vector Database | FAISS |
-| Document Loader | PyPDF |
+| Document Loader | PymuPDF |
 
 ## 4. Dataset
 
