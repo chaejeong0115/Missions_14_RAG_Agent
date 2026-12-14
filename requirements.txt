@@ -1,0 +1,33 @@
+# Jupyter Notebook
+ipykernel
+
+# Data Analysis
+numpy
+pandas
+matplotlib
+seaborn
+tqdm
+
+# Environment
+python-dotenv
+
+# OpenAI
+openai
+tiktoken
+
+# LangChain
+langchain
+langchain-core
+langchain-openai
+langchain-community
+langchain-text-splitters
+langchain-huggingface
+
+# LangGraph
+langgraph
+
+# Vector Database
+faiss-cpu
+
+# PDF
+pymupdf
